@@ -1,3 +1,0 @@
-Baris 1 dari file1
-Baris 2 dari file1
-Baris 3 dari file1
